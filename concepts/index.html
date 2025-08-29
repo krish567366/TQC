@@ -1,0 +1,1615 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A universal compiler for quantum computers based on topological principles and anyonic braiding">
+      
+      
+        <meta name="author" content="Krishna Bajpai">
+      
+      
+        <link rel="canonical" href="https://krish567366.github.io/TQC/concepts/">
+      
+      
+        <link rel="prev" href="../examples/">
+      
+      
+        <link rel="next" href="../architecture/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>Concepts - Topological Quantum Compiler (TQC)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../stylesheets/mermaid.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#concepts" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Topological Quantum Compiler (TQC)" class="md-header__button md-logo" aria-label="Topological Quantum Compiler (TQC)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Topological Quantum Compiler (TQC)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Concepts
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/krish567366/TQC" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    krish567366/TQC
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../installation/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  User Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../api/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  API Reference
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../contributing/" class="md-tabs__link">
+          
+  
+  
+  Development
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../faq/" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Topological Quantum Compiler (TQC)" class="md-nav__button md-logo" aria-label="Topological Quantum Compiler (TQC)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    Topological Quantum Compiler (TQC)
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/krish567366/TQC" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    krish567366/TQC
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Getting Started
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Getting Started
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Installation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quick Start
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Examples
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    User Guide
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            User Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Concepts
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Concepts
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topological-quantum-computation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Topological Quantum Computation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anyonic-quasiparticles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Anyonic Quasiparticles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Anyonic Quasiparticles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anyon-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Anyon Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fusion-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fusion Rules
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#braiding-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Braiding Operations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Braiding Operations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-braiding" class="md-nav__link">
+    <span class="md-ellipsis">
+      Basic Braiding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#braid-group-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      Braid Group Generators
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topological-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Topological Protection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#universal-quantum-computation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Universal Quantum Computation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Universal Quantum Computation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#computational-universality" class="md-nav__link">
+    <span class="md-ellipsis">
+      Computational Universality
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mathematical-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mathematical Framework
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mathematical Framework">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#f-matrices-and-r-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      F-Matrices and R-Matrices
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compilation-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Compilation Pipeline
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Architecture
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    API Reference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Development
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Development
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contributing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Testing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    About
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            About
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    FAQ
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Changelog
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../patents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Patents
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topological-quantum-computation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Topological Quantum Computation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anyonic-quasiparticles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Anyonic Quasiparticles
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Anyonic Quasiparticles">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#anyon-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Anyon Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fusion-rules" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fusion Rules
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#braiding-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Braiding Operations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Braiding Operations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-braiding" class="md-nav__link">
+    <span class="md-ellipsis">
+      Basic Braiding
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#braid-group-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      Braid Group Generators
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topological-protection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Topological Protection
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#universal-quantum-computation" class="md-nav__link">
+    <span class="md-ellipsis">
+      Universal Quantum Computation
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Universal Quantum Computation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#computational-universality" class="md-nav__link">
+    <span class="md-ellipsis">
+      Computational Universality
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#mathematical-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      Mathematical Framework
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mathematical Framework">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#f-matrices-and-r-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      F-Matrices and R-Matrices
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compilation-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Compilation Pipeline
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="concepts">Concepts<a class="headerlink" href="#concepts" title="Permanent link">&para;</a></h1>
+<h2 id="topological-quantum-computation">Topological Quantum Computation<a class="headerlink" href="#topological-quantum-computation" title="Permanent link">&para;</a></h2>
+<p>Topological quantum computation represents a paradigm shift from traditional gate-based quantum computing by encoding quantum information in the topological properties of exotic quantum states.</p>
+<pre class="mermaid"><code>flowchart TD
+    subgraph "Traditional Quantum Computing"
+        TQ[Fragile Qubits]
+        TG[Gate Operations]
+        TE[Environmental Noise]
+        TC[Error Correction]
+    end
+
+    subgraph "Topological Quantum Computing"
+        TA[Topologically Protected States]
+        TB[Braiding Operations]
+        TT[Topological Protection]
+        TF[Fault Tolerance]
+    end
+
+    TQ --&gt; TE
+    TE --&gt; TC
+    TG --&gt; TE
+
+    TA --&gt; TT
+    TT --&gt; TF
+    TB --&gt; TT
+
+    classDef traditional fill:#ff5722,stroke:#d84315,color:#fff
+    classDef topological fill:#4caf50,stroke:#2e7d32,color:#fff
+
+    class TQ,TG,TE,TC traditional
+    class TA,TB,TT,TF topological</code></pre>
+<h2 id="anyonic-quasiparticles">Anyonic Quasiparticles<a class="headerlink" href="#anyonic-quasiparticles" title="Permanent link">&para;</a></h2>
+<p>Anyons are exotic quasiparticles that exist in two-dimensional systems and exhibit non-trivial braiding statistics. Unlike fermions and bosons, anyons acquire complex phase factors when exchanged.</p>
+<h3 id="anyon-classification">Anyon Classification<a class="headerlink" href="#anyon-classification" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>graph TD
+    MATTER[Quantum Matter] --&gt; DIMENSIONS{Dimensionality}
+
+    DIMENSIONS --&gt;|3D| FERMIONS[Fermions&lt;br/&gt;θ = π]
+    DIMENSIONS --&gt;|3D| BOSONS[Bosons&lt;br/&gt;θ = 0]
+    DIMENSIONS --&gt;|2D| ANYONS[Anyons&lt;br/&gt;θ = arbitrary]
+
+    ANYONS --&gt; ABELIAN[Abelian Anyons&lt;br/&gt;Simple phases]
+    ANYONS --&gt; NONABELIAN[Non-Abelian Anyons&lt;br/&gt;Matrix transformations]
+
+    ABELIAN --&gt; LAUGHLIN[Laughlin States]
+    NONABELIAN --&gt; FIBONACCI[Fibonacci Anyons]
+    NONABELIAN --&gt; ISING[Ising Anyons]
+    NONABELIAN --&gt; PARAFERMIONS[Parafermions]
+
+    classDef standardClass fill:#9e9e9e,stroke:#616161,color:#fff
+    classDef anyonClass fill:#673ab7,stroke:#4527a0,color:#fff
+    classDef nonabelianClass fill:#e91e63,stroke:#ad1457,color:#fff
+
+    class FERMIONS,BOSONS standardClass
+    class ANYONS,ABELIAN anyonClass
+    class NONABELIAN,FIBONACCI,ISING,PARAFERMIONS nonabelianClass</code></pre>
+<h3 id="fusion-rules">Fusion Rules<a class="headerlink" href="#fusion-rules" title="Permanent link">&para;</a></h3>
+<p>Non-Abelian anyons follow specific fusion rules that determine how they combine:</p>
+<pre class="mermaid"><code>graph LR
+    subgraph "Fibonacci Anyons"
+        F1[τ × τ = 1 + τ]
+        F2[τ × 1 = τ]
+        F3[1 × 1 = 1]
+    end
+
+    subgraph "Ising Anyons"
+        I1[σ × σ = 1 + ψ]
+        I2[σ × ψ = σ]
+        I3[ψ × ψ = 1]
+        I4[1 × anything = anything]
+    end
+
+    classDef fibClass fill:#ff9800,stroke:#ef6c00,color:#fff
+    classDef isingClass fill:#2196f3,stroke:#0d47a1,color:#fff
+
+    class F1,F2,F3 fibClass
+    class I1,I2,I3,I4 isingClass</code></pre>
+<h2 id="braiding-operations">Braiding Operations<a class="headerlink" href="#braiding-operations" title="Permanent link">&para;</a></h2>
+<p>The fundamental computational operations in topological quantum computing are performed by braiding anyons around each other.</p>
+<h3 id="basic-braiding">Basic Braiding<a class="headerlink" href="#basic-braiding" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>sequenceDiagram
+    participant A as Anyon A
+    participant B as Anyon B
+    participant C as Anyon C
+
+    Note over A,C: Initial Configuration
+    A-&gt;&gt;B: Move around (clockwise)
+    Note over A,C: Braiding Operation σ₁
+    B-&gt;&gt;C: Move around (clockwise)  
+    Note over A,C: Braiding Operation σ₂
+    A-&gt;&gt;C: Move around (counter-clockwise)
+    Note over A,C: Braiding Operation σ₁⁻¹</code></pre>
+<h3 id="braid-group-generators">Braid Group Generators<a class="headerlink" href="#braid-group-generators" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart LR
+    subgraph "Braid Group Generators"
+        S1[σ₁: Exchange positions 1↔2]
+        S2[σ₂: Exchange positions 2↔3]
+        S3[σ₃: Exchange positions 3↔4]
+        SINV1[σ₁⁻¹: Reverse exchange 1↔2]
+    end
+
+    subgraph "Braid Relations"
+        R1[σᵢσⱼ = σⱼσᵢ for |i-j| ≥ 2]
+        R2[σᵢσᵢ₊₁σᵢ = σᵢ₊₁σᵢσᵢ₊₁]
+    end
+
+    S1 -.-&gt; R1
+    S2 -.-&gt; R1
+    S2 -.-&gt; R2
+    S3 -.-&gt; R2
+
+    classDef genClass fill:#4caf50,stroke:#2e7d32,color:#fff
+    classDef relClass fill:#ff9800,stroke:#ef6c00,color:#fff
+
+    class S1,S2,S3,SINV1 genClass
+    class R1,R2 relClass</code></pre>
+<h2 id="topological-protection">Topological Protection<a class="headerlink" href="#topological-protection" title="Permanent link">&para;</a></h2>
+<p>The key advantage of topological quantum computation is its inherent protection against local perturbations.</p>
+<pre class="mermaid"><code>graph TB
+    subgraph "Energy Landscape"
+        GROUND[Ground State Manifold]
+        GAP[Topological Gap Δ]
+        EXCITED[Excited States]
+    end
+
+    subgraph "Error Protection"
+        LOCAL[Local Perturbations&lt;br/&gt;E &lt; Δ]
+        GLOBAL[Global Changes&lt;br/&gt;E ≥ Δ]
+        PROTECTED[Protected Information]
+        CORRUPTED[Corrupted Information]
+    end
+
+    GROUND --- GAP
+    GAP --- EXCITED
+
+    LOCAL --&gt; PROTECTED
+    GLOBAL --&gt; CORRUPTED
+
+    GAP -.-&gt; LOCAL
+    GAP -.-&gt; GLOBAL
+
+    classDef energyClass fill:#2196f3,stroke:#0d47a1,color:#fff
+    classDef protectedClass fill:#4caf50,stroke:#2e7d32,color:#fff
+    classDef vulnerableClass fill:#f44336,stroke:#c62828,color:#fff
+
+    class GROUND,GAP,EXCITED energyClass
+    class LOCAL,PROTECTED protectedClass
+    class GLOBAL,CORRUPTED vulnerableClass</code></pre>
+<h2 id="universal-quantum-computation">Universal Quantum Computation<a class="headerlink" href="#universal-quantum-computation" title="Permanent link">&para;</a></h2>
+<p>Certain anyon types, particularly Fibonacci anyons, provide universal quantum computation through braiding alone.</p>
+<h3 id="computational-universality">Computational Universality<a class="headerlink" href="#computational-universality" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>flowchart TD
+    subgraph "Gate Requirements"
+        UNIV[Universal Gate Set]
+        CLIFFORD[Clifford Gates]
+        TGATE[T Gate / π/8 Gate]
+    end
+
+    subgraph "Topological Implementation"
+        BRAIDING[Braiding Operations]
+        FIBONACCI[Fibonacci Anyons]
+        SOLOVAY[Solovay-Kitaev Approximation]
+    end
+
+    subgraph "Quantum Algorithms"
+        SHOR[Shor's Algorithm]
+        GROVER[Grover's Search]
+        VQE[Variational Quantum Eigensolver]
+        QAOA[QAOA]
+    end
+
+    UNIV --&gt; CLIFFORD
+    UNIV --&gt; TGATE
+
+    BRAIDING --&gt; FIBONACCI
+    FIBONACCI --&gt; SOLOVAY
+    SOLOVAY --&gt; CLIFFORD
+    SOLOVAY --&gt; TGATE
+
+    CLIFFORD --&gt; SHOR
+    TGATE --&gt; SHOR
+    CLIFFORD --&gt; GROVER
+    TGATE --&gt; GROVER
+    CLIFFORD --&gt; VQE
+    TGATE --&gt; VQE
+    CLIFFORD --&gt; QAOA
+    TGATE --&gt; QAOA
+
+    classDef gateClass fill:#ff9800,stroke:#ef6c00,color:#fff
+    classDef topoClass fill:#673ab7,stroke:#4527a0,color:#fff
+    classDef algoClass fill:#4caf50,stroke:#2e7d32,color:#fff
+
+    class UNIV,CLIFFORD,TGATE gateClass
+    class BRAIDING,FIBONACCI,SOLOVAY topoClass
+    class SHOR,GROVER,VQE,QAOA algoClass</code></pre>
+<h2 id="mathematical-framework">Mathematical Framework<a class="headerlink" href="#mathematical-framework" title="Permanent link">&para;</a></h2>
+<h3 id="f-matrices-and-r-matrices">F-Matrices and R-Matrices<a class="headerlink" href="#f-matrices-and-r-matrices" title="Permanent link">&para;</a></h3>
+<p>The mathematical foundation of anyonic computation relies on F-matrices (fusion) and R-matrices (braiding):</p>
+<pre class="mermaid"><code>graph LR
+    subgraph "F-Matrix Transformation"
+        F1["(a × b) × c"]
+        F2["a × (b × c)"]
+        FMATRIX["F^{abc}_d"]
+    end
+
+    subgraph "R-Matrix Transformation"
+        R1["a × b"]
+        R2["b × a"]
+        RMATRIX["R^{ab}_c"]
+    end
+
+    F1 --&gt;|F-Matrix| F2
+    FMATRIX -.-&gt; F1
+    FMATRIX -.-&gt; F2
+
+    R1 --&gt;|R-Matrix| R2
+    RMATRIX -.-&gt; R1
+    RMATRIX -.-&gt; R2
+
+    classDef matrixClass fill:#9c27b0,stroke:#6a1b9a,color:#fff
+    classDef stateClass fill:#2196f3,stroke:#0d47a1,color:#fff
+
+    class FMATRIX,RMATRIX matrixClass
+    class F1,F2,R1,R2 stateClass</code></pre>
+<h2 id="compilation-pipeline">Compilation Pipeline<a class="headerlink" href="#compilation-pipeline" title="Permanent link">&para;</a></h2>
+<p>The TQC compilation process transforms conventional quantum circuits into topologically protected braid operations:</p>
+<pre class="mermaid"><code>flowchart TD
+    INPUT[Quantum Circuit] --&gt; PARSE[Circuit Parser]
+    PARSE --&gt; DECOMPOSE[Gate Decomposition]
+    DECOMPOSE --&gt; MAP[Anyon Mapping]
+    MAP --&gt; BRAID[Braid Generation]
+    BRAID --&gt; OPTIMIZE[Braid Optimization]
+    OPTIMIZE --&gt; SIMULATE[Anyonic Simulation]
+    SIMULATE --&gt; MEASURE[Measurement]
+    MEASURE --&gt; OUTPUT[Results]
+
+    subgraph "Optimization Strategies"
+        GREEDY[Greedy Simplification]
+        SOLOVAY_K[Solovay-Kitaev]
+        HEURISTIC[Heuristic Search]
+    end
+
+    OPTIMIZE -.-&gt; GREEDY
+    OPTIMIZE -.-&gt; SOLOVAY_K
+    OPTIMIZE -.-&gt; HEURISTIC
+
+    classDef processClass fill:#4caf50,stroke:#2e7d32,color:#fff
+    classDef optimizeClass fill:#ff9800,stroke:#ef6c00,color:#fff
+
+    class INPUT,PARSE,DECOMPOSE,MAP,BRAID,SIMULATE,MEASURE,OUTPUT processClass
+    class GREEDY,SOLOVAY_K,HEURISTIC optimizeClass</code></pre>
+<p>These concepts form the theoretical foundation that enables TQC to provide fault-tolerant quantum computation through topological protection, offering a revolutionary approach to quantum algorithm implementation.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../examples/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Examples">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Examples
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../architecture/" class="md-footer__link md-footer__link--next" aria-label="Next: Architecture">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Architecture
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Krishna Bajpai
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.code.select", "navigation.expand", "navigation.footer", "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

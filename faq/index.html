@@ -1,0 +1,1999 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A universal compiler for quantum computers based on topological principles and anyonic braiding">
+      
+      
+        <meta name="author" content="Krishna Bajpai">
+      
+      
+        <link rel="canonical" href="https://krish567366.github.io/TQC/faq/">
+      
+      
+        <link rel="prev" href="../testing/">
+      
+      
+        <link rel="next" href="../changelog/">
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>FAQ - Topological Quantum Compiler (TQC)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/_mkdocstrings.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../stylesheets/mermaid.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#frequently-asked-questions" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Topological Quantum Compiler (TQC)" class="md-header__button md-logo" aria-label="Topological Quantum Compiler (TQC)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Topological Quantum Compiler (TQC)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              FAQ
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="deep-purple" data-md-color-accent="purple"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/krish567366/TQC" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    krish567366/TQC
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../installation/" class="md-tabs__link">
+          
+  
+  
+  Getting Started
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../concepts/" class="md-tabs__link">
+          
+  
+  
+  User Guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../api/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  API Reference
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../contributing/" class="md-tabs__link">
+          
+  
+  
+  Development
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+  About
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Topological Quantum Compiler (TQC)" class="md-nav__button md-logo" aria-label="Topological Quantum Compiler (TQC)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 11a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M4.22 4.22C5.65 2.79 8.75 3.43 12 5.56c3.25-2.13 6.35-2.77 7.78-1.34s.79 4.53-1.34 7.78c2.13 3.25 2.77 6.35 1.34 7.78s-4.53.79-7.78-1.34c-3.25 2.13-6.35 2.77-7.78 1.34S3.43 15.25 5.56 12C3.43 8.75 2.79 5.65 4.22 4.22m11.32 4.24c.61.62 1.17 1.25 1.69 1.88 1.38-2.13 1.88-3.96 1.13-4.7-.74-.75-2.57-.25-4.7 1.13.63.52 1.26 1.08 1.88 1.69m-7.08 7.08c-.61-.62-1.17-1.25-1.69-1.88-1.38 2.13-1.88 3.96-1.13 4.7.74.75 2.57.25 4.7-1.13-.63-.52-1.26-1.08-1.88-1.69m-2.82-9.9c-.75.74-.25 2.57 1.13 4.7.52-.63 1.08-1.26 1.69-1.88.62-.61 1.25-1.17 1.88-1.69-2.13-1.38-3.96-1.88-4.7-1.13m4.24 8.48c.7.7 1.42 1.34 2.12 1.91.7-.57 1.42-1.21 2.12-1.91s1.34-1.42 1.91-2.12c-.57-.7-1.21-1.42-1.91-2.12S12.7 8.54 12 7.97c-.7.57-1.42 1.21-2.12 1.91S8.54 11.3 7.97 12c.57.7 1.21 1.42 1.91 2.12m8.48 4.24c.75-.74.25-2.57-1.13-4.7-.52.63-1.08 1.26-1.69 1.88-.62.61-1.25 1.17-1.88 1.69 2.13 1.38 3.96 1.88 4.7 1.13"/></svg>
+
+    </a>
+    Topological Quantum Compiler (TQC)
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/krish567366/TQC" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    krish567366/TQC
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Home
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Getting Started
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Getting Started
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Installation
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Quick Start
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Examples
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    User Guide
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            User Guide
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../concepts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Concepts
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Architecture
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    API Reference
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    Development
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            Development
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contributing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Contributing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Testing
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    About
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            About
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    FAQ
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    FAQ
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#general-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      General Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="General Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-topological-quantum-computing" class="md-nav__link">
+    <span class="md-ellipsis">
+      What is topological quantum computing?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-tqc-different-from-other-quantum-compilers" class="md-nav__link">
+    <span class="md-ellipsis">
+      How is TQC different from other quantum compilers?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-are-anyons" class="md-nav__link">
+    <span class="md-ellipsis">
+      What are anyons?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-anyon-types-does-tqc-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Which anyon types does TQC support?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installation-and-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      Installation and Setup
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation and Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#im-getting-import-errors-after-installation-whats-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      I'm getting import errors after installation. What's wrong?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jax-installation-is-failing-what-should-i-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      JAX installation is failing. What should I do?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-use-tqc-without-jax" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I use TQC without JAX?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#usage-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Usage Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Usage Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-size-circuits-can-tqc-handle" class="md-nav__link">
+    <span class="md-ellipsis">
+      What size circuits can TQC handle?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-choose-between-fibonacci-and-ising-anyons" class="md-nav__link">
+    <span class="md-ellipsis">
+      How do I choose between Fibonacci and Ising anyons?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-are-my-braid-sequences-so-long" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why are my braid sequences so long?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-accurate-are-the-compiled-braids" class="md-nav__link">
+    <span class="md-ellipsis">
+      How accurate are the compiled braids?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technical-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-does-tqc-simulate-anyonic-systems-classically" class="md-nav__link">
+    <span class="md-ellipsis">
+      How does TQC simulate anyonic systems classically?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#whats-the-relationship-between-braids-and-quantum-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's the relationship between braids and quantum gates?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-add-my-own-anyon-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I add my own anyon types?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-optimize-compilation-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      How do I optimize compilation performance?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Troubleshooting
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#my-simulation-is-taking-forever-whats-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      My simulation is taking forever. What's wrong?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#im-getting-invalid-anyon-label-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      I'm getting "Invalid anyon label" errors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-braid-visualization-isnt-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      The braid visualization isn't working
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-tqc-run-on-quantum-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can TQC run on quantum hardware?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#performance-and-scaling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance and Scaling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Performance and Scaling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-does-tqc-scale-with-circuit-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      How does TQC scale with circuit size?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-parallelize-tqc-computations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I parallelize TQC computations?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Help
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Getting Help">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-can-i-get-more-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Where can I get more help?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-can-i-contribute-to-tqc" class="md-nav__link">
+    <span class="md-ellipsis">
+      How can I contribute to TQC?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#is-tqc-production-ready" class="md-nav__link">
+    <span class="md-ellipsis">
+      Is TQC production-ready?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../changelog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Changelog
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../patents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Patents
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#general-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      General Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="General Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-topological-quantum-computing" class="md-nav__link">
+    <span class="md-ellipsis">
+      What is topological quantum computing?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-is-tqc-different-from-other-quantum-compilers" class="md-nav__link">
+    <span class="md-ellipsis">
+      How is TQC different from other quantum compilers?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-are-anyons" class="md-nav__link">
+    <span class="md-ellipsis">
+      What are anyons?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-anyon-types-does-tqc-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Which anyon types does TQC support?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#installation-and-setup" class="md-nav__link">
+    <span class="md-ellipsis">
+      Installation and Setup
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installation and Setup">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#im-getting-import-errors-after-installation-whats-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      I'm getting import errors after installation. What's wrong?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#jax-installation-is-failing-what-should-i-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      JAX installation is failing. What should I do?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-use-tqc-without-jax" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I use TQC without JAX?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#usage-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Usage Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Usage Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-size-circuits-can-tqc-handle" class="md-nav__link">
+    <span class="md-ellipsis">
+      What size circuits can TQC handle?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-choose-between-fibonacci-and-ising-anyons" class="md-nav__link">
+    <span class="md-ellipsis">
+      How do I choose between Fibonacci and Ising anyons?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-are-my-braid-sequences-so-long" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why are my braid sequences so long?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-accurate-are-the-compiled-braids" class="md-nav__link">
+    <span class="md-ellipsis">
+      How accurate are the compiled braids?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#technical-questions" class="md-nav__link">
+    <span class="md-ellipsis">
+      Technical Questions
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Technical Questions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-does-tqc-simulate-anyonic-systems-classically" class="md-nav__link">
+    <span class="md-ellipsis">
+      How does TQC simulate anyonic systems classically?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#whats-the-relationship-between-braids-and-quantum-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's the relationship between braids and quantum gates?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-add-my-own-anyon-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I add my own anyon types?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-do-i-optimize-compilation-performance" class="md-nav__link">
+    <span class="md-ellipsis">
+      How do I optimize compilation performance?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      Troubleshooting
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Troubleshooting">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#my-simulation-is-taking-forever-whats-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      My simulation is taking forever. What's wrong?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#im-getting-invalid-anyon-label-errors" class="md-nav__link">
+    <span class="md-ellipsis">
+      I'm getting "Invalid anyon label" errors
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-braid-visualization-isnt-working" class="md-nav__link">
+    <span class="md-ellipsis">
+      The braid visualization isn't working
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-tqc-run-on-quantum-hardware" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can TQC run on quantum hardware?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#performance-and-scaling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Performance and Scaling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Performance and Scaling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-does-tqc-scale-with-circuit-size" class="md-nav__link">
+    <span class="md-ellipsis">
+      How does TQC scale with circuit size?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#can-i-parallelize-tqc-computations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Can I parallelize TQC computations?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Getting Help
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Getting Help">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-can-i-get-more-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Where can I get more help?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#how-can-i-contribute-to-tqc" class="md-nav__link">
+    <span class="md-ellipsis">
+      How can I contribute to TQC?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#is-tqc-production-ready" class="md-nav__link">
+    <span class="md-ellipsis">
+      Is TQC production-ready?
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="frequently-asked-questions">Frequently Asked Questions<a class="headerlink" href="#frequently-asked-questions" title="Permanent link">&para;</a></h1>
+<h2 id="general-questions">General Questions<a class="headerlink" href="#general-questions" title="Permanent link">&para;</a></h2>
+<h3 id="what-is-topological-quantum-computing">What is topological quantum computing?<a class="headerlink" href="#what-is-topological-quantum-computing" title="Permanent link">&para;</a></h3>
+<p>Topological quantum computing is a revolutionary approach to quantum computation that encodes information in the <strong>topological properties</strong> of anyonic quasiparticles rather than fragile qubits. These properties are inherently protected from local environmental disturbances, making computations naturally fault-tolerant.</p>
+<h3 id="how-is-tqc-different-from-other-quantum-compilers">How is TQC different from other quantum compilers?<a class="headerlink" href="#how-is-tqc-different-from-other-quantum-compilers" title="Permanent link">&para;</a></h3>
+<p>Traditional quantum compilers (like Qiskit's transpiler) translate between different gate-based representations. TQC is unique because it:</p>
+<ul>
+<li>Compiles to <strong>braiding operations</strong> instead of gates</li>
+<li>Provides <strong>inherent fault tolerance</strong> through topological protection  </li>
+<li>Works with <strong>anyonic degrees of freedom</strong> rather than qubits</li>
+<li>Offers <strong>natural error suppression</strong> without requiring active error correction</li>
+</ul>
+<h3 id="what-are-anyons">What are anyons?<a class="headerlink" href="#what-are-anyons" title="Permanent link">&para;</a></h3>
+<p>Anyons are exotic quasiparticles that exist in two-dimensional systems. Unlike fermions or bosons, anyons have <strong>non-trivial braiding statistics</strong> - when you exchange two anyons, the quantum state picks up a complex phase or undergoes a unitary transformation. This braiding behavior is what enables topological quantum computation.</p>
+<h3 id="which-anyon-types-does-tqc-support">Which anyon types does TQC support?<a class="headerlink" href="#which-anyon-types-does-tqc-support" title="Permanent link">&para;</a></h3>
+<p>Currently, TQC supports:</p>
+<ul>
+<li><strong>Fibonacci anyons</strong> - Universal for quantum computation, simplest non-abelian anyons</li>
+<li><strong>Ising anyons</strong> - Related to the 2D Ising model, useful for certain algorithms</li>
+<li><strong>SU(2)_k anyons</strong> - Planned for future releases</li>
+</ul>
+<p>More anyon types can be added by implementing the <code>AnyonType</code> interface.</p>
+<h2 id="installation-and-setup">Installation and Setup<a class="headerlink" href="#installation-and-setup" title="Permanent link">&para;</a></h2>
+<h3 id="im-getting-import-errors-after-installation-whats-wrong">I'm getting import errors after installation. What's wrong?<a class="headerlink" href="#im-getting-import-errors-after-installation-whats-wrong" title="Permanent link">&para;</a></h3>
+<p>This usually indicates a problem with your Python environment. Try:</p>
+<ol>
+<li><strong>Check your Python version</strong>: TQC requires Python 3.10 or higher</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>python<span class="w"> </span>--version
+</span></code></pre></div>
+<ol>
+<li><strong>Verify TQC is installed</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>pip<span class="w"> </span>list<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>topological
+</span></code></pre></div>
+<ol>
+<li><strong>Try reinstalling</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>pip<span class="w"> </span>uninstall<span class="w"> </span>topological-quantum-compiler
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>pip<span class="w"> </span>install<span class="w"> </span>topological-quantum-compiler
+</span></code></pre></div>
+<ol>
+<li><strong>Use a virtual environment</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>python<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>tqc-env
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">source</span><span class="w"> </span>tqc-env/bin/activate<span class="w">  </span><span class="c1"># Windows: tqc-env\Scripts\activate</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>pip<span class="w"> </span>install<span class="w"> </span>topological-quantum-compiler
+</span></code></pre></div>
+<h3 id="jax-installation-is-failing-what-should-i-do">JAX installation is failing. What should I do?<a class="headerlink" href="#jax-installation-is-failing-what-should-i-do" title="Permanent link">&para;</a></h3>
+<p>JAX can be tricky to install. Try these solutions:</p>
+<ol>
+<li><strong>Install CPU-only version first</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s2">&quot;jax[cpu]&quot;</span>
+</span></code></pre></div>
+<ol>
+<li><strong>For NVIDIA GPUs</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s2">&quot;jax[cuda12_pip]&quot;</span><span class="w"> </span>-f<span class="w"> </span>https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+</span></code></pre></div>
+<ol>
+<li><strong>For Apple Silicon</strong>:</li>
+</ol>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>pip<span class="w"> </span>install<span class="w"> </span>--upgrade<span class="w"> </span><span class="s2">&quot;jax[metal]&quot;</span>
+</span></code></pre></div>
+<p>See <a href="https://jax.readthedocs.io/en/latest/installation.html">JAX installation guide</a> for platform-specific instructions.</p>
+<h3 id="can-i-use-tqc-without-jax">Can I use TQC without JAX?<a class="headerlink" href="#can-i-use-tqc-without-jax" title="Permanent link">&para;</a></h3>
+<p>JAX is currently required for tensor operations in the simulation engine. However, we're working on making it optional for users who only need compilation without simulation.</p>
+<h2 id="usage-questions">Usage Questions<a class="headerlink" href="#usage-questions" title="Permanent link">&para;</a></h2>
+<h3 id="what-size-circuits-can-tqc-handle">What size circuits can TQC handle?<a class="headerlink" href="#what-size-circuits-can-tqc-handle" title="Permanent link">&para;</a></h3>
+<p>TQC performance depends on several factors:</p>
+<ul>
+<li><strong>Small circuits</strong> (2-4 qubits): Very fast, real-time compilation and simulation</li>
+<li><strong>Medium circuits</strong> (5-8 qubits): Good performance, may take several seconds</li>
+<li><strong>Large circuits</strong> (9+ qubits): Performance depends on circuit structure and available memory</li>
+</ul>
+<p>The bottleneck is usually simulation rather than compilation. Compilation scales polynomially, while simulation scales exponentially with the number of anyons.</p>
+<h3 id="how-do-i-choose-between-fibonacci-and-ising-anyons">How do I choose between Fibonacci and Ising anyons?<a class="headerlink" href="#how-do-i-choose-between-fibonacci-and-ising-anyons" title="Permanent link">&para;</a></h3>
+<p><strong>Fibonacci anyons</strong>:</p>
+<ul>
+<li>✅ Universal for quantum computation</li>
+<li>✅ Simpler mathematical structure  </li>
+<li>✅ Well-studied in literature</li>
+<li>❌ May require more braids for some gates</li>
+</ul>
+<p><strong>Ising anyons</strong>:</p>
+<ul>
+<li>✅ Often more efficient for certain algorithms</li>
+<li>✅ Natural for fermion-based problems</li>
+<li>❌ Not universal alone (needs additional operations)</li>
+<li>❌ More complex mathematical structure</li>
+</ul>
+<p><strong>Recommendation</strong>: Start with Fibonacci anyons unless you have specific requirements.</p>
+<h3 id="why-are-my-braid-sequences-so-long">Why are my braid sequences so long?<a class="headerlink" href="#why-are-my-braid-sequences-so-long" title="Permanent link">&para;</a></h3>
+<p>Braid sequences can be longer than the original gate sequences because:</p>
+<ol>
+<li><strong>Approximation overhead</strong>: Complex gates require multiple braids to approximate</li>
+<li><strong>Non-locality</strong>: Moving anyons requires additional braiding operations</li>
+<li><strong>Limited gate set</strong>: Not all gates map directly to simple braids</li>
+</ol>
+<p><strong>Solutions</strong>:</p>
+<ul>
+<li>Increase optimization level: <code>optimization_level=3</code></li>
+<li>Use higher target fidelity: <code>target_fidelity=0.999</code></li>
+<li>Try different anyon types</li>
+<li>Preprocess circuits to use TQC-friendly gates</li>
+</ul>
+<h3 id="how-accurate-are-the-compiled-braids">How accurate are the compiled braids?<a class="headerlink" href="#how-accurate-are-the-compiled-braids" title="Permanent link">&para;</a></h3>
+<p>Accuracy depends on several factors:</p>
+<ul>
+<li><strong>Target fidelity setting</strong>: Higher values give more accurate but longer braids</li>
+<li><strong>Optimization level</strong>: Higher levels find better approximations</li>
+<li><strong>Circuit complexity</strong>: Simple circuits compile more accurately</li>
+<li><strong>Anyon type</strong>: Different anyons have different approximation capabilities</li>
+</ul>
+<p>Typical fidelities range from 0.95 to 0.999+ depending on settings.</p>
+<h2 id="technical-questions">Technical Questions<a class="headerlink" href="#technical-questions" title="Permanent link">&para;</a></h2>
+<h3 id="how-does-tqc-simulate-anyonic-systems-classically">How does TQC simulate anyonic systems classically?<a class="headerlink" href="#how-does-tqc-simulate-anyonic-systems-classically" title="Permanent link">&para;</a></h3>
+<p>TQC uses several techniques for efficient classical simulation:</p>
+<ol>
+<li><strong>Fusion tree basis</strong>: Represents anyonic states in the fusion tree basis</li>
+<li><strong>Sparse linear algebra</strong>: Exploits sparsity in small fusion spaces</li>
+<li><strong>Tensor networks</strong>: For larger systems, uses tensor network methods</li>
+<li><strong>JAX acceleration</strong>: Leverages JAX for efficient tensor operations</li>
+</ol>
+<p>The simulation is approximate but captures the essential physics of anyonic braiding.</p>
+<h3 id="whats-the-relationship-between-braids-and-quantum-gates">What's the relationship between braids and quantum gates?<a class="headerlink" href="#whats-the-relationship-between-braids-and-quantum-gates" title="Permanent link">&para;</a></h3>
+<p>The relationship is complex:</p>
+<ul>
+<li><strong>Single-qubit gates</strong> → Multiple anyonic braids (approximation required)</li>
+<li><strong>Two-qubit gates</strong> → Braiding between anyon pairs</li>
+<li><strong>Multi-qubit gates</strong> → Complex braiding patterns</li>
+</ul>
+<p>The compilation process uses techniques like the Solovay-Kitaev algorithm to find efficient braid approximations.</p>
+<h3 id="can-i-add-my-own-anyon-types">Can I add my own anyon types?<a class="headerlink" href="#can-i-add-my-own-anyon-types" title="Permanent link">&para;</a></h3>
+<p>Yes! TQC is designed to be extensible. To add a new anyon type:</p>
+<ol>
+<li><strong>Inherit from <code>AnyonType</code></strong>:</li>
+</ol>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">MyAnyons</span><span class="p">(</span><span class="n">AnyonType</span><span class="p">):</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a>        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="s2">&quot;MyAnyons&quot;</span><span class="p">,</span> <span class="n">quantum_dimension</span><span class="o">=</span><span class="mf">2.0</span><span class="p">)</span>
+</span></code></pre></div>
+<ol>
+<li><strong>Implement required methods</strong>:</li>
+<li><code>get_labels()</code> - Anyon species</li>
+<li><code>fusion_rules()</code> - How anyons fuse</li>
+<li><code>f_matrix()</code> - Pentagon equation matrices</li>
+<li>
+<p><code>r_matrix()</code> - Braiding phases</p>
+</li>
+<li>
+<p><strong>Add comprehensive tests</strong> for mathematical consistency</p>
+</li>
+<li>
+<p><strong>Update factory functions</strong> to include your anyon type</p>
+</li>
+</ol>
+<p>See the <a href="../contributing/">Contributing Guide</a> for detailed instructions.</p>
+<h3 id="how-do-i-optimize-compilation-performance">How do I optimize compilation performance?<a class="headerlink" href="#how-do-i-optimize-compilation-performance" title="Permanent link">&para;</a></h3>
+<p>Several strategies can improve performance:</p>
+<p><strong>For Compilation</strong>:</p>
+<ul>
+<li>Use <code>optimization_level=0</code> for fastest compilation</li>
+<li>Reduce <code>target_fidelity</code> for shorter braids</li>
+<li>Preprocess circuits to use native TQC gates</li>
+</ul>
+<p><strong>For Simulation</strong>:</p>
+<ul>
+<li>Reduce number of shots: <code>shots=100</code></li>
+<li>Use smaller circuits when possible</li>
+<li>Consider statevector simulation instead of sampling</li>
+</ul>
+<p><strong>For Large Systems</strong>:</p>
+<ul>
+<li>Use tensor network simulation (<code>max_bond_dimension</code>)</li>
+<li>Enable JAX GPU acceleration if available</li>
+<li>Process circuits in smaller chunks</li>
+</ul>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<h3 id="my-simulation-is-taking-forever-whats-wrong">My simulation is taking forever. What's wrong?<a class="headerlink" href="#my-simulation-is-taking-forever-whats-wrong" title="Permanent link">&para;</a></h3>
+<p>Long simulation times usually indicate:</p>
+<ol>
+<li><strong>Too many anyons</strong>: Simulation time grows exponentially</li>
+<li><strong>Complex braid sequences</strong>: Long braids take more time</li>
+<li><strong>High shot count</strong>: Reduce to 100-1000 for testing</li>
+</ol>
+<p><strong>Solutions</strong>:</p>
+<ul>
+<li>Start with smaller circuits</li>
+<li>Use <code>simulate_statevector()</code> instead of <code>simulate()</code> for testing</li>
+<li>Check if your circuit compiles to reasonable braid lengths</li>
+</ul>
+<h3 id="im-getting-invalid-anyon-label-errors">I'm getting "Invalid anyon label" errors<a class="headerlink" href="#im-getting-invalid-anyon-label-errors" title="Permanent link">&para;</a></h3>
+<p>This error occurs when:</p>
+<ol>
+<li><strong>Typos in anyon labels</strong>: Check spelling ("τ" not "t")</li>
+<li><strong>Mixing anyon types</strong>: Don't mix Fibonacci and Ising labels</li>
+<li><strong>Incorrect initialization</strong>: Make sure metadata matches anyon type</li>
+</ol>
+<p><strong>Fix</strong>: Use the correct labels from <code>anyon_type.get_labels()</code>.</p>
+<h3 id="the-braid-visualization-isnt-working">The braid visualization isn't working<a class="headerlink" href="#the-braid-visualization-isnt-working" title="Permanent link">&para;</a></h3>
+<p>Visualization issues are often due to:</p>
+<ol>
+<li><strong>Missing matplotlib</strong>: <code>pip install matplotlib</code></li>
+<li><strong>No display available</strong>: Save to file instead of showing</li>
+<li><strong>Large braids</strong>: Very long braids may not render well</li>
+</ol>
+<p><strong>Solutions</strong>:</p>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="c1"># Save to file instead of displaying</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="n">svg</span> <span class="o">=</span> <span class="n">braid</span><span class="o">.</span><span class="n">visualize</span><span class="p">(</span><span class="n">filename</span><span class="o">=</span><span class="s2">&quot;my_braid.svg&quot;</span><span class="p">)</span>
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="c1"># For large braids, try simplifying first</span>
+</span><span id="__span-8-5"><a id="__codelineno-8-5" name="__codelineno-8-5" href="#__codelineno-8-5"></a><span class="n">simplified</span> <span class="o">=</span> <span class="n">braid</span><span class="o">.</span><span class="n">simplify</span><span class="p">()</span>
+</span><span id="__span-8-6"><a id="__codelineno-8-6" name="__codelineno-8-6" href="#__codelineno-8-6"></a><span class="n">svg</span> <span class="o">=</span> <span class="n">simplified</span><span class="o">.</span><span class="n">visualize</span><span class="p">()</span>
+</span></code></pre></div>
+<h3 id="can-tqc-run-on-quantum-hardware">Can TQC run on quantum hardware?<a class="headerlink" href="#can-tqc-run-on-quantum-hardware" title="Permanent link">&para;</a></h3>
+<p>TQC currently provides <strong>classical simulation</strong> of topological quantum systems. Real topological quantum hardware is still in early experimental stages.</p>
+<p>However, TQC's output (braid sequences) could theoretically be executed on future topological quantum computers when they become available.</p>
+<h2 id="performance-and-scaling">Performance and Scaling<a class="headerlink" href="#performance-and-scaling" title="Permanent link">&para;</a></h2>
+<h3 id="how-does-tqc-scale-with-circuit-size">How does TQC scale with circuit size?<a class="headerlink" href="#how-does-tqc-scale-with-circuit-size" title="Permanent link">&para;</a></h3>
+<p><strong>Compilation scaling</strong> (polynomial):</p>
+<ul>
+<li>Time: O(n²) to O(n³) depending on optimization level</li>
+<li>Memory: O(n) for circuit representation</li>
+</ul>
+<p><strong>Simulation scaling</strong> (exponential):</p>
+<ul>
+<li>Time: O(2^n) for exact simulation</li>
+<li>Memory: O(2^n) for state storage</li>
+</ul>
+<p><strong>Practical limits</strong>:</p>
+<ul>
+<li>Compilation: Can handle 20+ qubit circuits</li>
+<li>Simulation: Limited to ~10 qubits for exact simulation</li>
+</ul>
+<h3 id="can-i-parallelize-tqc-computations">Can I parallelize TQC computations?<a class="headerlink" href="#can-i-parallelize-tqc-computations" title="Permanent link">&para;</a></h3>
+<p>Currently, TQC runs on a single thread, but parallelization opportunities exist:</p>
+<ul>
+<li><strong>JAX vectorization</strong>: Some tensor operations are automatically parallelized</li>
+<li><strong>Multiple circuits</strong>: Compile different circuits in parallel processes</li>
+<li><strong>Monte Carlo sampling</strong>: Parallelize measurement sampling</li>
+</ul>
+<p>Future versions will include better parallelization support.</p>
+<h2 id="getting-help">Getting Help<a class="headerlink" href="#getting-help" title="Permanent link">&para;</a></h2>
+<h3 id="where-can-i-get-more-help">Where can I get more help?<a class="headerlink" href="#where-can-i-get-more-help" title="Permanent link">&para;</a></h3>
+<p>If your question isn't answered here:</p>
+<ol>
+<li><strong>Search existing issues</strong>: <a href="https://github.com/tqc/topological-quantum-compiler/issues">GitHub Issues</a></li>
+<li><strong>Ask the community</strong>: <a href="https://github.com/tqc/topological-quantum-compiler/discussions">GitHub Discussions</a></li>
+<li><strong>Check examples</strong>: <a href="https://github.com/tqc/topological-quantum-compiler/tree/main/examples">GitHub Examples</a></li>
+<li><strong>Read the docs</strong>: Complete <a href="../api/">API Reference</a></li>
+</ol>
+<h3 id="how-can-i-contribute-to-tqc">How can I contribute to TQC?<a class="headerlink" href="#how-can-i-contribute-to-tqc" title="Permanent link">&para;</a></h3>
+<p>We welcome all types of contributions:</p>
+<ul>
+<li><strong>Bug reports</strong>: Help us fix issues</li>
+<li><strong>Feature requests</strong>: Suggest improvements  </li>
+<li><strong>Code contributions</strong>: Add new features or anyon types</li>
+<li><strong>Documentation</strong>: Improve guides and examples</li>
+<li><strong>Testing</strong>: Help us find edge cases</li>
+</ul>
+<p>See our <a href="../contributing/">Contributing Guide</a> for details on how to get involved.</p>
+<h3 id="is-tqc-production-ready">Is TQC production-ready?<a class="headerlink" href="#is-tqc-production-ready" title="Permanent link">&para;</a></h3>
+<p>TQC v0.1.0 is an <strong>alpha release</strong> suitable for:</p>
+<p>✅ <strong>Research and education</strong><br />
+✅ <strong>Prototyping and experimentation</strong><br />
+✅ <strong>Algorithm development</strong><br />
+✅ <strong>Learning topological quantum computing</strong>  </p>
+<p>❌ <strong>Not yet recommended for</strong>:</p>
+<ul>
+<li>Mission-critical applications</li>
+<li>Large-scale production use  </li>
+<li>Real-time systems</li>
+</ul>
+<p>We're working toward production readiness in future releases.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../testing/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Testing">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Testing
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../changelog/" class="md-footer__link md-footer__link--next" aria-label="Next: Changelog">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Changelog
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Krishna Bajpai
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "content.code.select", "navigation.expand", "navigation.footer", "navigation.sections", "navigation.tabs", "navigation.tabs.sticky", "navigation.top", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../javascripts/extra.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

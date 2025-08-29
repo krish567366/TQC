@@ -1,0 +1,110 @@
+site_name: Topological Quantum Compiler
+site_description: A universal compiler for quantum computers based on topological principles and anyonic braiding
+site_url: https://tqc.github.io/topological-quantum-compiler
+repo_url: https://github.com/tqc/topological-quantum-compiler
+repo_name: tqc/topological-quantum-compiler
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - toc.integrate
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_root_heading: true
+            show_root_toc_entry: false
+            show_signature_annotations: true
+            show_source: false
+            members_order: source
+            separate_signature: true
+            filters: ["!^_"]
+            merge_init_into_class: true
+  - git-revision-date-localized:
+      enable_creation_date: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: installation.md
+    - Quickstart: quickstart.md
+  - Tutorials:
+    - Basic Compilation: tutorials/basic_compilation.md
+    - Advanced Techniques: tutorials/advanced_techniques.md
+    - Optimization Strategies: tutorials/optimization.md
+  - API Reference:
+    - Overview: api.md
+    - Compiler: api/compiler.md
+    - Anyons: api/anyons.md
+    - Braids: api/braids.md
+    - Simulation: api/simulation.md
+    - Optimization: api/optimization.md
+  - Development:
+    - Contributing: contributing.md
+    - Changelog: changelog.md
+  - FAQ: faq.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.arithmatex:
+      generic: true
+  - footnotes
+  - meta
+  - def_list
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/tqc/topological-quantum-compiler
+    - icon: fontawesome/brands/python
+      link: https://pypi.org/project/topological-quantum-compiler/
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
