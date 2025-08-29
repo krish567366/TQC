@@ -1,0 +1,121 @@
+site_name: Topological Quantum Compiler (TQC)
+site_description: A universal compiler for quantum computers based on topological principles and anyonic braiding
+site_author: Krishna Bajpai
+site_url: https://krish567366.github.io/TQC
+
+repo_url: https://github.com/krish567366/TQC
+repo_name: krish567366/TQC
+edit_uri: edit/main/docs/
+
+# Copyright
+copyright: Copyright &copy; 2025 Krishna Bajpai
+
+# Configuration
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - content.code.select
+    - navigation.expand
+    - navigation.footer
+    - navigation.sections
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.top
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    logo: material/atom
+
+# Plugins
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            docstring_style: google
+            show_source: false
+            show_bases: true
+            heading_level: 2
+
+extra_css:
+  - stylesheets/extra.css
+  - stylesheets/mermaid.css
+
+extra_javascript:
+  - javascripts/extra.js
+  - https://unpkg.com/mermaid@10.6.1/dist/mermaid.min.js
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# Page tree
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Installation: installation.md
+    - Quick Start: quickstart.md
+    - Examples: examples.md
+  - User Guide:
+    - Concepts: concepts.md
+    - Architecture: architecture.md
+  - API Reference: api.md
+  - Development:
+    - Contributing: contributing.md
+    - Testing: testing.md
+  - About:
+    - FAQ: faq.md
+    - Changelog: changelog.md
+    - Patents: patents.md
